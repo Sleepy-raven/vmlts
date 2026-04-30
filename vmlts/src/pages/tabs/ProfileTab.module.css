@@ -1,0 +1,178 @@
+.wrap { padding-bottom: 1rem; animation: fadeIn .3s ease; }
+
+/* Header */
+.header {
+  padding: 28px 20px 20px;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 4px;
+}
+
+.avatar {
+  width: 84px; height: 84px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 700;
+  color: #0A0E1A;
+  margin: 0 auto 12px;
+}
+
+.name  { font-family: var(--font-display); font-size: 20px; font-weight: 700; }
+.email { font-size: 13px; color: var(--text2); margin-top: 3px; }
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: rgba(0,212,170,.1);
+  color: var(--accent);
+  border: 1px solid rgba(0,212,170,.3);
+  border-radius: var(--radius-full);
+  padding: 4px 14px;
+  font-size: 12px;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+/* Sub-tabs */
+.subTabs {
+  display: flex;
+  margin: 16px 20px;
+  background: var(--bg3);
+  border-radius: var(--radius-md);
+  padding: 3px;
+}
+.subTab {
+  flex: 1;
+  text-align: center;
+  padding: 9px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  color: var(--text2);
+  background: transparent;
+  border: none;
+  transition: all .2s;
+}
+.subTabActive { background: var(--card); color: var(--text); }
+
+.content {}
+
+/* Stats grid */
+.statGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 0 20px 16px;
+}
+.statBox {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 14px;
+}
+.statLabel { font-size: 11px; color: var(--text3); }
+.statVal   { font-family: var(--font-display); font-size: 22px; font-weight: 700; margin-top: 2px; }
+
+.secHead  { padding: 0 20px 10px; }
+.secTitle { font-family: var(--font-display); font-size: 16px; font-weight: 700; }
+
+/* Positions */
+.posCard {
+  margin: 0 20px 20px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.posRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 16px;
+}
+
+.posSym    { font-size: 13px; font-weight: 700; }
+.posDetail { font-size: 11px; color: var(--text3); margin-top: 1px; }
+.posRight  { text-align: right; }
+.posPnl    { font-size: 13px; font-weight: 600; }
+.posPct    { font-size: 11px; margin-top: 1px; }
+
+/* Risk */
+.riskSummary {
+  margin: 0 20px 14px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+}
+.riskLabel    { font-size: 12px; color: var(--text2); margin-bottom: 4px; }
+.riskTierName { font-family: var(--font-display); font-size: 24px; font-weight: 700; color: var(--amber); }
+.riskDetail   { font-size: 12px; color: var(--text3); margin-top: 4px; margin-bottom: 12px; }
+.barText      { font-size: 11px; color: var(--text3); margin-top: 6px; }
+
+.tierCard {
+  margin: 0 20px 10px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 14px 16px;
+  transition: border-color .2s;
+}
+.tierLocked { opacity: .5; }
+
+.tierTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.tierName   { font-size: 15px; font-weight: 700; }
+.tierStatus { font-size: 11px; padding: 3px 10px; border-radius: var(--radius-full); font-weight: 500; }
+.tierDetail { font-size: 11px; color: var(--text3); margin-top: 6px; }
+
+/* Progress bar */
+.bar { background: var(--bg3); border-radius: 4px; height: 6px; overflow: hidden; }
+.barFill { height: 100%; border-radius: 4px; background: var(--accent); transition: width .5s ease; }
+
+/* Settings */
+.settingsList { padding: 0 20px; margin-top: 8px; }
+
+.settingItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+}
+.settingLeft  { display: flex; align-items: center; gap: 12px; }
+.settingIcon  { width: 36px; height: 36px; border-radius: 10px; background: var(--bg3); display: flex; align-items: center; justify-content: center; font-size: 16px; }
+.settingTitle { font-size: 14px; font-weight: 500; }
+.settingSub   { font-size: 11px; color: var(--text3); margin-top: 1px; }
+.arrow        { color: var(--text3); font-size: 20px; }
+
+/* Sign out */
+.signOutBtn {
+  margin: 20px 20px 0;
+  width: calc(100% - 40px);
+  background: rgba(239,68,68,.1);
+  color: var(--red);
+  border: 1px solid rgba(239,68,68,.3);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background .2s;
+}
+.signOutBtn:hover { background: rgba(239,68,68,.18); }
+
+.pos { color: var(--green); }
+.neg { color: var(--red);   }

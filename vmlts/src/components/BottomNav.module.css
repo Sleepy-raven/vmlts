@@ -1,0 +1,41 @@
+.nav {
+  display: flex;
+  background: var(--bg2);
+  border-top: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 0 16px;
+  gap: 4px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: opacity .2s;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  opacity: .38;
+  transition: opacity .2s;
+  color: var(--text);
+}
+
+.label {
+  font-size: 10px;
+  color: var(--text2);
+  opacity: .38;
+  transition: opacity .2s, color .2s;
+  letter-spacing: .3px;
+}
+
+.active .icon  { opacity: 1; color: var(--accent); }
+.active .label { opacity: 1; color: var(--accent); }

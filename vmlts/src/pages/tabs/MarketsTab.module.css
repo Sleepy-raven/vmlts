@@ -1,0 +1,102 @@
+.wrap { padding-bottom: 1rem; animation: fadeIn .3s ease; }
+
+.topbar { padding: 20px 20px 10px; }
+.title  { font-family: var(--font-display); font-size: 22px; font-weight: 700; letter-spacing: -.5px; }
+
+.filters {
+  display: flex;
+  gap: 8px;
+  padding: 0 20px 14px;
+  overflow-x: auto;
+}
+
+.pill {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  padding: 6px 14px;
+  font-size: 12px;
+  color: var(--text2);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all .2s;
+}
+.pillActive { background: var(--accent); color: #0A0E1A; border-color: var(--accent); font-weight: 600; }
+
+/* Chart */
+.chartCard {
+  margin: 0 20px 14px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+}
+
+.chartHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.chartSym { font-family: var(--font-display); font-size: 15px; font-weight: 700; }
+
+.tfRow { display: flex; gap: 2px; }
+.tfBtn {
+  background: transparent;
+  border: none;
+  color: var(--text3);
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all .2s;
+}
+.tfActive { background: var(--bg3); color: var(--accent); }
+
+.chartCanvas { width: 100%; overflow: hidden; border-radius: 8px; }
+
+/* Market card */
+.mktCard {
+  margin: 0 20px 12px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+}
+
+.mktTop { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.mktPair { font-family: var(--font-display); font-size: 16px; font-weight: 700; }
+.mktType {
+  font-size: 10px;
+  background: var(--bg3);
+  color: var(--text2);
+  padding: 3px 8px;
+  border-radius: 6px;
+  letter-spacing: .5px;
+}
+
+.mktPriceLine { display: flex; align-items: baseline; gap: 10px; margin-bottom: 12px; }
+.mktPrice { font-family: var(--font-display); font-size: 22px; font-weight: 700; }
+
+.mktStats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 12px; }
+.stat { background: var(--bg3); border-radius: 8px; padding: 8px; }
+.statL { font-size: 10px; color: var(--text3); }
+.statV { font-size: 13px; font-weight: 600; margin-top: 2px; }
+
+.tradeBtns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.tradeBtn {
+  border: none;
+  border-radius: 10px;
+  padding: 11px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity .2s;
+}
+.tradeBtn:hover { opacity: .85; }
+.buy  { background: rgba(16,185,129,.2);  color: var(--green); }
+.sell { background: rgba(239,68,68,.2);   color: var(--red);   }
+
+.pos { color: var(--green); font-size: 14px; font-weight: 600; }
+.neg { color: var(--red);   font-size: 14px; font-weight: 600; }
